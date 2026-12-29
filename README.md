@@ -1,4 +1,4 @@
-# Prayer Lock
+# Salat Lock
 
 A Windows app that reminds you before each prayer, then hibernates your laptop at athan so you stop working and go pray. Your open files and apps are kept.
 

@@ -17,7 +17,7 @@ from pathlib import Path
 import webview
 
 # ---------- settings ----------
-CITY, COUNTRY = "Sharjah", "AE"
+CITY, COUNTRY = "New York", "US"
 AUTO_LOCATION = False          # True = guess the city from your internet connection
 WARNINGS = [10 * 60, 3 * 60]   # seconds before athan
 LOCK = 15 * 60                 # seconds the laptop stays unusable after athan
